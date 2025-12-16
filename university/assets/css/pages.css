@@ -1,0 +1,79 @@
+.page-content h1 {
+  margin-bottom: 20px;
+  color: #004080;
+}
+
+.department-list {
+  list-style: none;
+  padding-left: 0;
+  max-width: 400px;
+  margin: 0 auto;
+}
+
+.department-list li {
+  margin: 10px 0;
+  border-bottom: 1px solid #ddd;
+  padding-bottom: 10px;
+}
+
+.department-list li a {
+  font-weight: 600;
+  color: #0077cc;
+}
+
+.faculty-list {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  flex-wrap: wrap;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.faculty-card {
+  background: white;
+  box-shadow: 0 3px 7px rgb(0 0 0 / 0.1);
+  border-radius: 10px;
+  width: 220px;
+  padding: 15px;
+  text-align: center;
+  transition: transform 0.3s ease;
+}
+
+.faculty-card:hover {
+  transform: translateY(-8px);
+}
+
+.faculty-card img {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 10px;
+}
+
+form label {
+  display: block;
+  margin: 12px 0 5px 0;
+  font-weight: 600;
+  color: #004080;
+}
+
+form input, form select, form textarea {
+  width: 100%;
+  padding: 8px 10px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+  font-size: 1rem;
+}
+
+form textarea {
+  resize: vertical;
+  min-height: 100px;
+  font-family: inherit;
+}
+
+.form-message {
+  margin-top: 15px;
+  font-weight: 600;
+}

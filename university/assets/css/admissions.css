@@ -1,0 +1,117 @@
+/* Admissions page styles */
+
+.admissions-page {
+  max-width: 700px;
+  margin: 60px auto 80px auto;
+  padding: 0 20px;
+  color: var(--dark-gray);
+}
+
+.admissions-page h1 {
+  font-size: 2.8rem;
+  font-weight: 700;
+  margin-bottom: 15px;
+  color: var(--primary-blue);
+  text-align: center;
+}
+
+.admissions-page .intro-text {
+  font-size: 1.15rem;
+  margin-bottom: 35px;
+  color: var(--text-muted);
+  text-align: center;
+}
+
+/* Form styles */
+#admission-form {
+  background: white;
+  padding: 30px 40px;
+  border-radius: 15px;
+  box-shadow: 0 8px 20px var(--shadow-light);
+}
+
+.form-group {
+  margin-bottom: 20px;
+  display: flex;
+  flex-direction: column;
+}
+
+.form-group label {
+  font-weight: 600;
+  margin-bottom: 8px;
+  color: var(--primary-blue);
+}
+
+.required {
+  color: #e63946;
+  margin-left: 2px;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="tel"],
+input[type="date"],
+select,
+textarea {
+  padding: 12px 15px;
+  font-size: 1rem;
+  border: 2px solid #ddd;
+  border-radius: 8px;
+  transition: border-color 0.3s ease;
+  font-family: inherit;
+  resize: vertical;
+}
+
+input[type="text"]:focus,
+input[type="email"]:focus,
+input[type="tel"]:focus,
+input[type="date"]:focus,
+select:focus,
+textarea:focus {
+  outline: none;
+  border-color: var(--accent-blue);
+  box-shadow: 0 0 5px var(--accent-blue);
+}
+
+textarea {
+  min-height: 90px;
+}
+
+button.btn-primary {
+  display: block;
+  width: 100%;
+  padding: 15px 0;
+  background-color: var(--accent-blue);
+  color: white;
+  font-weight: 700;
+  font-size: 1.15rem;
+  border: none;
+  border-radius: 30px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  margin-top: 10px;
+}
+
+button.btn-primary:hover {
+  background-color: #005fa3;
+}
+
+/* Form message styling */
+.form-message {
+  margin-top: 20px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  text-align: center;
+  color: var(--primary-blue);
+}
+
+/* Responsive */
+@media (max-width: 480px) {
+  .admissions-page {
+    margin: 40px 15px 60px 15px;
+  }
+
+  #admission-form {
+    padding: 25px 20px;
+  }
+}

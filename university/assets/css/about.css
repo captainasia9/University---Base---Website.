@@ -1,0 +1,93 @@
+/* Theme Colors - reuse your main theme variables if possible */
+:root {
+  --primary-blue: #004080;
+  --accent-blue: #0077cc;
+  --soft-gray: #f4f6f8;
+  --dark-gray: #222;
+  --text-muted: #555;
+  --shadow-light: rgba(0, 0, 0, 0.1);
+}
+
+/* Page Content */
+.page-content.about-page {
+  max-width: 960px;
+  margin: 60px auto 80px auto;
+  padding: 0 20px;
+  color: var(--dark-gray);
+}
+
+/* Heading */
+.about-page h1 {
+  font-size: 2.8rem;
+  font-weight: 700;
+  margin-bottom: 40px;
+  color: var(--primary-blue);
+  text-align: center;
+}
+
+/* Container to hold text and image side by side */
+.about-container {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+  align-items: center;
+}
+
+/* Text section */
+.about-text p {
+  font-size: 1.15rem;
+  line-height: 1.7;
+  margin-bottom: 20px;
+  color: var(--text-muted);
+}
+
+/* Image container for better control */
+.about-image-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Image styling */
+.about-image {
+  max-width: 100%;
+  height: auto;
+  border-radius: 20px;
+  box-shadow: 0 10px 20px var(--shadow-light);
+  object-fit: cover;
+  transition: transform 0.3s ease;
+  cursor: default;
+}
+
+.about-image:hover,
+.about-image:focus {
+  transform: scale(1.05);
+  outline: none;
+}
+
+/* Responsive adjustments */
+@media (max-width: 900px) {
+  .about-container {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+
+  .about-page h1 {
+    font-size: 2.4rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .about-page {
+    margin: 40px 15px 60px 15px;
+  }
+
+  .about-page h1 {
+    font-size: 2rem;
+  }
+
+  .about-text p {
+    font-size: 1rem;
+    margin-bottom: 18px;
+  }
+}

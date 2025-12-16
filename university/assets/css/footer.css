@@ -1,0 +1,47 @@
+/* Reset box-sizing and basic font */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  line-height: 1.6;
+}
+
+html, body {
+  height: 100%; /* Needed for flexbox layout */
+  background: #f9f9f9;
+  color: #333;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh; /* Full viewport height */
+  margin: 0;
+  padding: 0;
+}
+
+/* Main content area */
+main, .page-content {
+  flex: 1 0 auto; /* Grow and shrink, take remaining space */
+  padding: 20px 30px;
+  max-width: 1000px;
+  margin: 0 auto 30px auto;
+}
+
+/* Footer styles */
+footer {
+  background-color: #004080;
+  color: white;
+  text-align: center;
+  padding: 20px 15px;
+  flex-shrink: 0; /* Do not shrink */
+  font-size: 0.9rem;
+}
+
+footer a {
+  color: #a0c4ff;
+  text-decoration: none;
+}
+
+footer a:hover {
+  color: #fff;
+  text-decoration: underline;
+}

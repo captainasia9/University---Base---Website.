@@ -1,0 +1,91 @@
+/* Root colors from main.css assumed available */
+
+.faculty-page {
+  max-width: 1000px;
+  margin: 60px auto 80px auto;
+  padding: 0 20px;
+  color: var(--dark-gray);
+  text-align: center;
+}
+
+.faculty-page h1 {
+  font-size: 2.8rem;
+  font-weight: 700;
+  margin-bottom: 40px;
+  color: var(--primary-blue);
+}
+
+/* Faculty list container */
+.faculty-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 30px;
+  justify-content: center;
+}
+
+/* Each faculty card */
+.faculty-card {
+  background: white;
+  width: 280px;
+  border-radius: 15px;
+  box-shadow: 0 6px 15px var(--shadow-light);
+  padding: 20px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  cursor: default;
+}
+
+.faculty-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 12px 25px rgba(0,0,0,0.15);
+}
+
+/* Faculty image */
+.faculty-card img {
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+  border-radius: 12px;
+  margin-bottom: 15px;
+  box-shadow: 0 6px 10px rgba(0,0,0,0.1);
+}
+
+/* Faculty name */
+.faculty-card h3 {
+  margin-bottom: 8px;
+  color: var(--primary-blue);
+  font-size: 1.4rem;
+  font-weight: 700;
+}
+
+/* Faculty department */
+.faculty-card p {
+  font-size: 1.1rem;
+  color: var(--text-muted);
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .faculty-list {
+    justify-content: center;
+    gap: 25px;
+  }
+
+  .faculty-card {
+    width: 90%;
+    max-width: 350px;
+  }
+
+  .faculty-card img {
+    height: 250px;
+  }
+}
+
+@media (max-width: 480px) {
+  .faculty-page h1 {
+    font-size: 2.2rem;
+  }
+
+  .faculty-card img {
+    height: 200px;
+  }
+}

@@ -1,0 +1,103 @@
+/* Root theme colors (reuse or redefine as needed) */
+:root {
+  --primary-blue: #004080;
+  --accent-blue: #0077cc;
+  --soft-gray: #f4f6f8;
+  --dark-gray: #222;
+  --text-muted: #555;
+  --shadow-light: rgba(0, 0, 0, 0.1);
+}
+
+/* Page content container */
+.page-content.departments-page {
+  max-width: 900px;
+  margin: 60px auto 80px auto;
+  padding: 0 20px;
+  color: var(--dark-gray);
+}
+
+/* Heading */
+.departments-page h1 {
+  font-size: 2.8rem;
+  font-weight: 700;
+  margin-bottom: 40px;
+  color: var(--primary-blue);
+  text-align: center;
+}
+
+/* Department list as a flex row */
+.department-list {
+  list-style: none;
+  padding-left: 0;
+  display: flex;
+  flex-wrap: wrap;  /* Wrap to next line if needed */
+  gap: 20px;
+  justify-content: center; /* center cards horizontally */
+}
+
+/* Each department card */
+.department-list li {
+  background: white;
+  padding: 20px 25px;
+  border-radius: 15px;
+  box-shadow: 0 6px 15px var(--shadow-light);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  text-align: center;
+
+  flex: 0 0 280px; /* fixed width so multiple cards fit per row */
+  box-sizing: border-box;
+}
+
+.department-list li:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 12px 25px rgba(0, 0, 0, 0.15);
+}
+
+/* Links styling */
+.department-list li a {
+  color: var(--accent-blue);
+  font-weight: 700;
+  font-size: 1.2rem;
+  text-decoration: none;
+  display: block;
+}
+
+.department-list li a:hover,
+.department-list li a:focus {
+  text-decoration: underline;
+  outline: none;
+  color: var(--primary-blue);
+}
+
+/* Responsive tweaks */
+@media (max-width: 600px) {
+  .department-list {
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch; /* smooth scrolling on iOS */
+    padding-bottom: 10px; /* space below for scrollbar */
+  }
+
+  .department-list li {
+    flex: 0 0 250px;
+    margin-right: 15px;
+  }
+}
+
+@media (max-width: 480px) {
+  .departments-page {
+    margin: 40px 15px 60px 15px;
+  }
+
+  .departments-page h1 {
+    font-size: 2.2rem;
+  }
+
+  .department-list li {
+    padding: 15px 20px;
+  }
+
+  .department-list li a {
+    font-size: 1.1rem;
+  }
+}

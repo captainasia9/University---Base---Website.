@@ -1,0 +1,101 @@
+/* Theme colors reused */
+:root {
+  --primary-blue: #004080;
+  --accent-blue: #0077cc;
+  --soft-gray: #f4f6f8;
+}
+
+/* Page background */
+body {
+  background-color: var(--soft-gray);
+  color: #222;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  margin: 0;
+  padding: 0;
+  line-height: 1.6;
+}
+
+/* Header section */
+.events-header {
+  max-width: 900px;
+  margin: 50px auto 40px auto;
+  text-align: center;
+  padding: 0 20px;
+}
+
+.events-header h1 {
+  color: var(--primary-blue);
+  font-size: 3rem;
+  font-weight: 700;
+  margin-bottom: 15px;
+}
+
+.events-header p {
+  font-size: 1.25rem;
+  color: #555;
+}
+
+/* Events list container */
+.events-list-section {
+  max-width: 900px;
+  margin: 0 auto 80px auto;
+  padding: 0 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+
+/* Individual event cards */
+.event-card {
+  background: white;
+  border-radius: 15px;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+  padding: 25px 30px;
+  transition: box-shadow 0.3s ease, transform 0.3s ease;
+  cursor: default;
+}
+
+.event-card:hover {
+  box-shadow: 0 12px 30px rgba(0,0,0,0.18);
+  transform: translateY(-8px);
+}
+
+.event-card h2 {
+  color: var(--primary-blue);
+  font-weight: 700;
+  font-size: 1.8rem;
+  margin-bottom: 10px;
+}
+
+.event-card p {
+  color: #444;
+  font-size: 1.1rem;
+  margin-bottom: 8px;
+}
+
+.event-card p strong {
+  color: var(--accent-blue);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .events-header h1 {
+    font-size: 2.2rem;
+  }
+
+  .events-header p {
+    font-size: 1.1rem;
+  }
+
+  .event-card {
+    padding: 20px;
+  }
+
+  .event-card h2 {
+    font-size: 1.5rem;
+  }
+
+  .events-list-section {
+    padding: 0 15px;
+  }
+}

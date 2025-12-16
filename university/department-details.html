@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Department Details</title>
+  <link rel="stylesheet" href="assets/css/main.css" />
+  <link rel="stylesheet" href="assets/css/navbar.css" />
+  <link rel="stylesheet" href="assets/css/footer.css" />
+  <link rel="stylesheet" href="assets/css/pages.css" />
+  <link rel="stylesheet" href="assets/css/responsive.css" />
+</head>
+<body>
+  <header>
+    <nav class="navbar">
+      <div class="logo">
+        <a href="index.html">UniLogo</a>
+      </div>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="departments.html" class="active">Departments</a></li>
+        <li><a href="faculty.html">Faculty</a></li>
+        <li><a href="admissions.html">Admissions</a></li>
+        <li><a href="events.html">Events</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <button class="hamburger" id="hamburger">&#9776;</button>
+    </nav>
+  </header>
+
+  <main class="page-content">
+    <h1 id="dept-title">Department Name</h1>
+    <p id="dept-description">Loading description...</p>
+    <h2>Courses Offered</h2>
+    <ul id="dept-courses"></ul>
+  </main>
+
+  <footer>
+    <div class="footer-content">
+      <p>&copy; 2025 University Name. All rights reserved.</p>
+      <p><a href="contact.html">Contact Us</a></p>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+  <script>
+    // Simple department data
+    const departments = {
+      cs: {
+        title: "Computer Science",
+        description: "The Computer Science department offers courses in programming, algorithms, AI, and software engineering.",
+        courses: ["Introduction to Programming", "Data Structures", "Algorithms", "Artificial Intelligence"]
+      },
+      business: {
+        title: "Business Administration",
+        description: "Focus on leadership, management, marketing, and finance.",
+        courses: ["Principles of Management", "Marketing 101", "Financial Accounting", "Business Ethics"]
+      },
+      engineering: {
+        title: "Engineering",
+        description: "Innovative programs in civil, mechanical, electrical engineering.",
+        courses: ["Statics", "Thermodynamics", "Circuit Analysis", "Material Science"]
+      },
+      arts: {
+        title: "Arts & Humanities",
+        description: "Explore history, languages, philosophy, and culture.",
+        courses: ["World History", "Philosophy Basics", "Modern Literature", "Cultural Studies"]
+      },
+      science: {
+        title: "Science",
+        description: "Programs in biology, chemistry, physics, and environmental science.",
+        courses: ["Biology I", "General Chemistry", "Physics I", "Environmental Science"]
+      }
+    };
+
+    function getQueryParam(param) {
+      const urlParams = new URLSearchParams(window.location.search);
+      return urlParams.get(param);
+    }
+
+    function loadDepartment() {
+      const deptKey = getQueryParam('dept') || 'cs';
+      const dept = departments[deptKey];
+
+      if (dept) {
+        document.getElementById('dept-title').textContent = dept.title;
+        document.getElementById('dept-description').textContent = dept.description;
+        const coursesList = document.getElementById('dept-courses');
+        coursesList.innerHTML = '';
+        dept.courses.forEach(course => {
+          const li = document.createElement('li');
+          li.textContent = course;
+          coursesList.appendChild(li);
+        });
+      } else {
+        document.getElementById('dept-title').textContent = "Department Not Found";
+        document.getElementById('dept-description').textContent = "";
+      }
+    }
+
+    window.onload = loadDepartment;
+  </script>
+</body>
+</html>
